@@ -1,0 +1,132 @@
+{
+  "cell": "VA12",
+  "type": "Motor Neuron",
+  "segments": [
+    {
+      "id": "0",
+      "name": "Seg0_soma_0",
+      "parent": null,
+      "cable": "0",
+      "proximal": {
+        "x": -0.1,
+        "y": 362.45,
+        "z": -18.15,
+        "diameter": 4.1833
+      },
+      "distal": {
+        "x": -0.1,
+        "y": 362.45,
+        "z": -18.15,
+        "diameter": 4.1833
+      }
+    },
+    {
+      "id": "1",
+      "name": "Seg0_axon_0",
+      "parent": "0",
+      "cable": "1",
+      "proximal": {
+        "x": -0.1,
+        "y": 362.45,
+        "z": -18.15,
+        "diameter": 0.6
+      },
+      "distal": {
+        "x": -0.1,
+        "y": 362.4,
+        "z": -18.199999,
+        "diameter": 0.6
+      }
+    },
+    {
+      "id": "2",
+      "name": "Seg2_axon_0",
+      "parent": "1",
+      "cable": "1",
+      "distal": {
+        "x": -0.1,
+        "y": 359.40002,
+        "z": -19.6,
+        "diameter": 0.6
+      }
+    },
+    {
+      "id": "3",
+      "name": "Seg3_axon_0",
+      "parent": "2",
+      "cable": "1",
+      "distal": {
+        "x": -0.1,
+        "y": 350.8,
+        "z": -23.6,
+        "diameter": 0.56568545
+      }
+    },
+    {
+      "id": "4",
+      "name": "Seg4_axon_0",
+      "parent": "3",
+      "cable": "1",
+      "distal": {
+        "x": -0.1,
+        "y": 318.9,
+        "z": -26.9,
+        "diameter": 0.56568545
+      }
+    },
+    {
+      "id": "5",
+      "name": "Seg5_axon_0",
+      "parent": "4",
+      "cable": "1",
+      "distal": {
+        "x": -0.1,
+        "y": 291.4,
+        "z": -25.099998,
+        "diameter": 0.56568545
+      }
+    },
+    {
+      "id": "6",
+      "name": "Seg6_axon_0",
+      "parent": "5",
+      "cable": "1",
+      "distal": {
+        "x": -0.1,
+        "y": 262.2,
+        "z": -22.9,
+        "diameter": 0.56568545
+      }
+    },
+    {
+      "id": "7",
+      "name": "Seg7_axon_0",
+      "parent": "6",
+      "cable": "1",
+      "distal": {
+        "x": -0.1,
+        "y": 260.3,
+        "z": -22.9,
+        "diameter": 0.56568545
+      }
+    }
+  ],
+  "cables": [
+    {
+      "id": "0",
+      "name": "Soma",
+      "groups": [
+        "all",
+        "soma_group"
+      ]
+    },
+    {
+      "id": "1",
+      "name": "Axon",
+      "groups": [
+        "all",
+        "axon_group"
+      ]
+    }
+  ]
+}
